@@ -1,0 +1,15 @@
+{
+  "name": "brushy-tickets",
+  "version": "1.0.0",
+  "description": "Bot de tickets para Brush Studio",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}

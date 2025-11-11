@@ -43,17 +43,16 @@ client.on('interactionCreate', async (interaction) => {
     const estado = interaction.options.getString('estado');
     const channel = interaction.channel;
     
-    // IDs de tus roles
+    // IDs de tus roles (CORREGIDO)
     const roles = {
       pendiente: '1437623936694095972',
       proceso: '1437623939332309154',
-      terminado: '1437624191770955786',
+      terminado: '1437624169490550845', // ✅ ID corregido
       cancelado: '1437624196506193960'
     };
     
     try {
       // Obtener el usuario que abrió el ticket
-      // Buscar en el nombre del canal o en el tema del canal
       const ticketUser = await getTicketUser(channel);
       
       if (!ticketUser) {
@@ -159,7 +158,7 @@ client.on('channelDelete', async (channel) => {
         const roles = {
           pendiente: '1437623936694095972',
           proceso: '1437623939332309154',
-          terminado: '1437624191770955786',
+          terminado: '1437624169490550845', // ✅ ID corregido
           cancelado: '1437624196506193960'
         };
         
